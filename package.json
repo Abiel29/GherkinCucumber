@@ -1,0 +1,14 @@
+{
+  "name": "portfolio-cucumber-testing",
+  "version": "1.0.0",
+  "description": "Portfolio automation testing dengan Cucumber dan Gherkin",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:report": "cucumber-js --format html:reports/cucumber-report.html"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.3.1",
+    "@playwright/test": "^1.42.1",
+    "playwright": "^1.42.1"
+  }
+}
